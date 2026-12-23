@@ -1,0 +1,2361 @@
+[
+  {
+    "name": "desktop-en-home",
+    "route": "/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-home.png",
+    "title": "Antares — Cloud infrastructure built for AI and high-performance computing",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "CLOUD INFRASTRUCTURE BUILT FOR AI AND HIGH-PERFORMANCE COMPUTING"
+    ],
+    "badHeights": [
+      "SPAN.hero__line 56/67",
+      "SPAN.hero__line 56/67",
+      "SPAN.hero__line hero__line--accent 56/67"
+    ],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-solutions",
+    "route": "/solutions/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-solutions.png",
+    "title": "Solutions — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Infrastructure, engineered for what comes next."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-solutions-hpc-data-center",
+    "route": "/solutions/hpc-data-center/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-solutions-hpc-data-center.png",
+    "title": "High-Performance Computing Data Center Solution — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "High-Performance Computing Data Center Solution"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-solutions-ai-infrastructure",
+    "route": "/solutions/ai-infrastructure/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-solutions-ai-infrastructure.png",
+    "title": "Growth-Oriented AI Infrastructure — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Growth-Oriented AI Infrastructure"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries",
+    "route": "/industries/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries.png",
+    "title": "Industries — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Compute, tailored to your ambition."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-cloud-services",
+    "route": "/industries/cloud-services/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-cloud-services.png",
+    "title": "Cloud Services — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud Services"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-machine-learning",
+    "route": "/industries/machine-learning/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-machine-learning.png",
+    "title": "Machine Learning — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Machine Learning"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-financial-services",
+    "route": "/industries/financial-services/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-financial-services.png",
+    "title": "Financial Services — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Financial Services"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-physical-ai-robotics",
+    "route": "/industries/physical-ai-robotics/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-physical-ai-robotics.png",
+    "title": "Physical AI & Robotics — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Physical AI & Robotics"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-retail-commerce",
+    "route": "/industries/retail-commerce/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-retail-commerce.png",
+    "title": "Retail & Commerce — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Retail & Commerce"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-media-entertainment",
+    "route": "/industries/media-entertainment/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-media-entertainment.png",
+    "title": "Media & Entertainment — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Media & Entertainment"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-healthcare",
+    "route": "/industries/healthcare/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-healthcare.png",
+    "title": "Healthcare — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Healthcare"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-industries-other-industries",
+    "route": "/industries/other-industries/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-industries-other-industries.png",
+    "title": "Other Industries — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Other Industries"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-about",
+    "route": "/about/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-about.png",
+    "title": "About Antares — Built on engineering, guided by the long term",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud infrastructure built for AI and high-performance computing."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-about-team",
+    "route": "/about/team/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-about-team.png",
+    "title": "About Antares — Built on engineering, guided by the long term",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud infrastructure built for AI and high-performance computing."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-about-partners",
+    "route": "/about/partners/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-about-partners.png",
+    "title": "About Antares — Built on engineering, guided by the long term",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud infrastructure built for AI and high-performance computing."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-contact",
+    "route": "/contact/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-contact.png",
+    "title": "Contact — Let's talk about your next workload | Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Let's talk about your next workload."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-en-privacy-policy",
+    "route": "/privacy-policy/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-en-privacy-policy.png",
+    "title": "Privacy Policy — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "Privacy Policy"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-home",
+    "route": "/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-home.png",
+    "title": "Antares — Cloud infrastructure built for AI and high-performance computing",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "CLOUD INFRASTRUCTURE BUILT FOR AI AND HIGH-PERFORMANCE COMPUTING"
+    ],
+    "badHeights": [
+      "SPAN.hero__line 76/81",
+      "SPAN.hero__line 38/43",
+      "SPAN.hero__line hero__line--accent 76/81"
+    ],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-solutions",
+    "route": "/solutions/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-solutions.png",
+    "title": "Solutions — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Infrastructure, engineered for what comes next."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-solutions-hpc-data-center",
+    "route": "/solutions/hpc-data-center/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-solutions-hpc-data-center.png",
+    "title": "High-Performance Computing Data Center Solution — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "High-Performance Computing Data Center Solution"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-solutions-ai-infrastructure",
+    "route": "/solutions/ai-infrastructure/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-solutions-ai-infrastructure.png",
+    "title": "Growth-Oriented AI Infrastructure — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Growth-Oriented AI Infrastructure"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries",
+    "route": "/industries/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries.png",
+    "title": "Industries — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Compute, tailored to your ambition."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-cloud-services",
+    "route": "/industries/cloud-services/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-cloud-services.png",
+    "title": "Cloud Services — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud Services"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-machine-learning",
+    "route": "/industries/machine-learning/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-machine-learning.png",
+    "title": "Machine Learning — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Machine Learning"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-financial-services",
+    "route": "/industries/financial-services/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-financial-services.png",
+    "title": "Financial Services — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Financial Services"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-physical-ai-robotics",
+    "route": "/industries/physical-ai-robotics/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-physical-ai-robotics.png",
+    "title": "Physical AI & Robotics — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Physical AI & Robotics"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-retail-commerce",
+    "route": "/industries/retail-commerce/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-retail-commerce.png",
+    "title": "Retail & Commerce — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Retail & Commerce"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-media-entertainment",
+    "route": "/industries/media-entertainment/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-media-entertainment.png",
+    "title": "Media & Entertainment — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Media & Entertainment"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-healthcare",
+    "route": "/industries/healthcare/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-healthcare.png",
+    "title": "Healthcare — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Healthcare"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-industries-other-industries",
+    "route": "/industries/other-industries/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-industries-other-industries.png",
+    "title": "Other Industries — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Other Industries"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-about",
+    "route": "/about/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-about.png",
+    "title": "About Antares — Built on engineering, guided by the long term",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud infrastructure built for AI and high-performance computing."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-about-team",
+    "route": "/about/team/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-about-team.png",
+    "title": "About Antares — Built on engineering, guided by the long term",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud infrastructure built for AI and high-performance computing."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-about-partners",
+    "route": "/about/partners/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-about-partners.png",
+    "title": "About Antares — Built on engineering, guided by the long term",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud infrastructure built for AI and high-performance computing."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-contact",
+    "route": "/contact/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-contact.png",
+    "title": "Contact — Let's talk about your next workload | Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Let's talk about your next workload."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-en-privacy-policy",
+    "route": "/privacy-policy/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/cloud-services/",
+      "/industries/machine-learning/",
+      "/industries/financial-services/",
+      "/industries/physical-ai-robotics/",
+      "/industries/retail-commerce/",
+      "/industries/media-entertainment/",
+      "/industries/healthcare/",
+      "/industries/other-industries/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-en-privacy-policy.png",
+    "title": "Privacy Policy — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "Privacy Policy"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-home",
+    "route": "/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-home.png",
+    "title": "Antares 安塔里斯 — 為 AI 與高效能運算而生的雲端基礎設施",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "為 AI 與高效能運算 而生的雲端基礎設施"
+    ],
+    "badHeights": [
+      "SPAN.hero__line 56/67",
+      "SPAN.hero__line hero__line--accent 56/67"
+    ],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-solutions",
+    "route": "/solutions/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-solutions.png",
+    "title": "解決方案 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "為下一個時代， 預先建好基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-solutions-hpc-data-center",
+    "route": "/solutions/hpc-data-center/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-solutions-hpc-data-center.png",
+    "title": "高效能運算（HPC）資料中心解決方案 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "高效能運算（HPC）資料中心解決方案"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-solutions-ai-infrastructure",
+    "route": "/solutions/ai-infrastructure/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-solutions-ai-infrastructure.png",
+    "title": "成長型 AI 基礎設施 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "成長型 AI 基礎設施"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-industries",
+    "route": "/industries/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-industries.png",
+    "title": "產業應用 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "讓算力， 貼合您的雄心。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-industries-retail-commerce",
+    "route": "/industries/retail-commerce/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-industries-retail-commerce.png",
+    "title": "零售與商業 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "零售與商業"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-about",
+    "route": "/about/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-about.png",
+    "title": "關於安塔里斯 — 以工程為本，以長期為念",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "專為 AI 與高效能運算 打造的雲端基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-about-team",
+    "route": "/about/team/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-about-team.png",
+    "title": "關於安塔里斯 — 以工程為本，以長期為念",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "專為 AI 與高效能運算 打造的雲端基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-about-partners",
+    "route": "/about/partners/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-about-partners.png",
+    "title": "關於安塔里斯 — 以工程為本，以長期為念",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "專為 AI 與高效能運算 打造的雲端基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-contact",
+    "route": "/contact/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-contact.png",
+    "title": "聯絡我們 — 談談您的下一個工作負載 | Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "談談您的 下一個工作負載。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "desktop-zh-privacy-policy",
+    "route": "/privacy-policy/",
+    "device": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/solutions/ai-infrastructure/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\desktop-zh-privacy-policy.png",
+    "title": "隱私權政策 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "brokenImages": 0,
+    "h1": [
+      "隱私權政策"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-home",
+    "route": "/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-home.png",
+    "title": "Antares 安塔里斯 — 為 AI 與高效能運算而生的雲端基礎設施",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "為 AI 與高效能運算 而生的雲端基礎設施"
+    ],
+    "badHeights": [
+      "SPAN.hero__line 38/43",
+      "SPAN.hero__line hero__line--accent 38/43"
+    ],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-solutions",
+    "route": "/solutions/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-solutions.png",
+    "title": "解決方案 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "為下一個時代， 預先建好基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-solutions-hpc-data-center",
+    "route": "/solutions/hpc-data-center/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-solutions-hpc-data-center.png",
+    "title": "高效能運算（HPC）資料中心解決方案 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "高效能運算（HPC）資料中心解決方案"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-industries",
+    "route": "/industries/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-industries.png",
+    "title": "產業應用 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "讓算力， 貼合您的雄心。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-industries-retail-commerce",
+    "route": "/industries/retail-commerce/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-industries-retail-commerce.png",
+    "title": "零售與商業 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "零售與商業"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-about",
+    "route": "/about/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-about.png",
+    "title": "關於安塔里斯 — 以工程為本，以長期為念",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "專為 AI 與高效能運算 打造的雲端基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-about-team",
+    "route": "/about/team/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-about-team.png",
+    "title": "關於安塔里斯 — 以工程為本，以長期為念",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "專為 AI 與高效能運算 打造的雲端基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-about-partners",
+    "route": "/about/partners/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-about-partners.png",
+    "title": "關於安塔里斯 — 以工程為本，以長期為念",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "專為 AI 與高效能運算 打造的雲端基礎設施。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-contact",
+    "route": "/contact/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-contact.png",
+    "title": "聯絡我們 — 談談您的下一個工作負載 | Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "談談您的 下一個工作負載。"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "mobile-zh-privacy-policy",
+    "route": "/privacy-policy/",
+    "device": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/solutions/hpc-data-center/",
+      "/industries/",
+      "/industries/retail-commerce/",
+      "/about/",
+      "/about/team/",
+      "/about/partners/",
+      "/contact/",
+      "/privacy-policy/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\mobile-zh-privacy-policy.png",
+    "title": "隱私權政策 — Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 390,
+    "innerW": 390,
+    "brokenImages": 0,
+    "h1": [
+      "隱私權政策"
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "tablet-en-home",
+    "route": "/",
+    "device": "tablet",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/about/",
+      "/contact/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\tablet-en-home.png",
+    "title": "Antares — Cloud infrastructure built for AI and high-performance computing",
+    "hiddenReveal": 0,
+    "scrollW": 820,
+    "innerW": 820,
+    "brokenImages": 0,
+    "h1": [
+      "CLOUD INFRASTRUCTURE BUILT FOR AI AND HIGH-PERFORMANCE COMPUTING"
+    ],
+    "badHeights": [
+      "SPAN.hero__line 41/48",
+      "SPAN.hero__line 41/48",
+      "SPAN.hero__line hero__line--accent 41/48"
+    ],
+    "errors": []
+  },
+  {
+    "name": "tablet-en-solutions",
+    "route": "/solutions/",
+    "device": "tablet",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/about/",
+      "/contact/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\tablet-en-solutions.png",
+    "title": "Solutions — Antares",
+    "hiddenReveal": 0,
+    "scrollW": 820,
+    "innerW": 820,
+    "brokenImages": 0,
+    "h1": [
+      "Infrastructure, engineered for what comes next."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "tablet-en-about",
+    "route": "/about/",
+    "device": "tablet",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/about/",
+      "/contact/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\tablet-en-about.png",
+    "title": "About Antares — Built on engineering, guided by the long term",
+    "hiddenReveal": 0,
+    "scrollW": 820,
+    "innerW": 820,
+    "brokenImages": 0,
+    "h1": [
+      "Cloud infrastructure built for AI and high-performance computing."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "tablet-en-contact",
+    "route": "/contact/",
+    "device": "tablet",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "lang": "en",
+    "routes": [
+      "/",
+      "/solutions/",
+      "/about/",
+      "/contact/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\tablet-en-contact.png",
+    "title": "Contact — Let's talk about your next workload | Antares",
+    "hiddenReveal": 0,
+    "scrollW": 820,
+    "innerW": 820,
+    "brokenImages": 0,
+    "h1": [
+      "Let's talk about your next workload."
+    ],
+    "badHeights": [],
+    "errors": []
+  },
+  {
+    "name": "tablet-zh-home",
+    "route": "/",
+    "device": "tablet",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/contact/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\tablet-zh-home.png",
+    "title": "Antares 安塔里斯 — 為 AI 與高效能運算而生的雲端基礎設施",
+    "hiddenReveal": 0,
+    "scrollW": 820,
+    "innerW": 820,
+    "brokenImages": 0,
+    "h1": [
+      "為 AI 與高效能運算 而生的雲端基礎設施"
+    ],
+    "badHeights": [
+      "SPAN.hero__line 41/48",
+      "SPAN.hero__line hero__line--accent 41/48"
+    ],
+    "errors": []
+  },
+  {
+    "name": "tablet-zh-contact",
+    "route": "/contact/",
+    "device": "tablet",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "lang": "zh-Hant",
+    "routes": [
+      "/",
+      "/contact/"
+    ],
+    "file": "D:\\PersonalDocs\\Documents\\Working_Files\\E-commerce\\01 JP Vehicle Trading\\Websites\\antares-emerald\\qa\\full\\tablet-zh-contact.png",
+    "title": "聯絡我們 — 談談您的下一個工作負載 | Antares 安塔里斯",
+    "hiddenReveal": 0,
+    "scrollW": 820,
+    "innerW": 820,
+    "brokenImages": 0,
+    "h1": [
+      "談談您的 下一個工作負載。"
+    ],
+    "badHeights": [],
+    "errors": []
+  }
+]

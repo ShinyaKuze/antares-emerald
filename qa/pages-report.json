@@ -1,0 +1,281 @@
+{
+  "base": "http://127.0.0.1:8125/antares-emerald/site",
+  "date": "2026-12-23T06:22:37.095Z",
+  "total": 54,
+  "passed": 54,
+  "failed": 0,
+  "fatal": null,
+  "failures": [],
+  "results": [
+    {
+      "name": "200 · /",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/\",\"styles\":true,\"h1\":[\"CLOUD INFRASTRUCTURE BUILT FOR AI AND HIGH-PERFORMANCE COMPUTING\"]}"
+    },
+    {
+      "name": "200 · /solutions/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /solutions/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/solutions/\",\"styles\":true,\"h1\":[\"Infrastructure, engineered for what comes next.\"]}"
+    },
+    {
+      "name": "200 · /solutions/hpc-data-center/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /solutions/hpc-data-center/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/solutions/hpc-data-center/\",\"styles\":true,\"h1\":[\"High-Performance Computing Data Center Solution\"]}"
+    },
+    {
+      "name": "200 · /solutions/ai-infrastructure/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /solutions/ai-infrastructure/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/solutions/ai-infrastructure/\",\"styles\":true,\"h1\":[\"Growth-Oriented AI Infrastructure\"]}"
+    },
+    {
+      "name": "200 · /industries/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/\",\"styles\":true,\"h1\":[\"Compute, tailored to your ambition.\"]}"
+    },
+    {
+      "name": "200 · /industries/cloud-services/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/cloud-services/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/cloud-services/\",\"styles\":true,\"h1\":[\"Cloud Services\"]}"
+    },
+    {
+      "name": "200 · /industries/machine-learning/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/machine-learning/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/machine-learning/\",\"styles\":true,\"h1\":[\"Machine Learning\"]}"
+    },
+    {
+      "name": "200 · /industries/financial-services/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/financial-services/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/financial-services/\",\"styles\":true,\"h1\":[\"Financial Services\"]}"
+    },
+    {
+      "name": "200 · /industries/physical-ai-robotics/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/physical-ai-robotics/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/physical-ai-robotics/\",\"styles\":true,\"h1\":[\"Physical AI & Robotics\"]}"
+    },
+    {
+      "name": "200 · /industries/retail-commerce/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/retail-commerce/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/retail-commerce/\",\"styles\":true,\"h1\":[\"Retail & Commerce\"]}"
+    },
+    {
+      "name": "200 · /industries/media-entertainment/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/media-entertainment/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/media-entertainment/\",\"styles\":true,\"h1\":[\"Media & Entertainment\"]}"
+    },
+    {
+      "name": "200 · /industries/healthcare/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/healthcare/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/healthcare/\",\"styles\":true,\"h1\":[\"Healthcare\"]}"
+    },
+    {
+      "name": "200 · /industries/other-industries/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /industries/other-industries/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/industries/other-industries/\",\"styles\":true,\"h1\":[\"Other Industries\"]}"
+    },
+    {
+      "name": "200 · /about/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /about/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/about/\",\"styles\":true,\"h1\":[\"Cloud infrastructure built for AI and high-performance computing.\"]}"
+    },
+    {
+      "name": "200 · /about/team/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /about/team/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/about/\",\"styles\":true,\"h1\":[\"Cloud infrastructure built for AI and high-performance computing.\"]}"
+    },
+    {
+      "name": "200 · /about/partners/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /about/partners/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/about/\",\"styles\":true,\"h1\":[\"Cloud infrastructure built for AI and high-performance computing.\"]}"
+    },
+    {
+      "name": "200 · /contact/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /contact/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/contact/\",\"styles\":true,\"h1\":[\"Let's talk about your next workload.\"]}"
+    },
+    {
+      "name": "200 · /privacy-policy/",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "Subpath document, CSS + one h1 · /privacy-policy/",
+      "pass": true,
+      "detail": "{\"path\":\"/antares-emerald/site/privacy-policy/\",\"styles\":true,\"h1\":[\"Privacy Policy\"]}"
+    },
+    {
+      "name": "No internal link resolves outside the project-site prefix",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 29 unique internal targets return 200 under the subpath",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All internal hash anchors resolve under the subpath",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Subpath crawl emits no console, HTTP or request errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All images load during a natural mobile scroll",
+      "pass": true,
+      "detail": "{\"count\":26,\"bad\":[],\"overflow\":0,\"hero\":[390,844,390,844]}"
+    },
+    {
+      "name": "Static home has no horizontal overflow at 390px",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "Hero Canvas 2D is painted and animating from a static host",
+      "pass": true,
+      "detail": "{\"bytes\":3006930,\"framing\":true,\"width\":1440,\"height\":900}"
+    },
+    {
+      "name": "Language switch on a static host changes hero + navigation to zh-Hant",
+      "pass": true,
+      "detail": "{\"lang\":\"zh-Hant\",\"title\":\"為 AI 與高效能運算 而生的雲端基礎設施\",\"nav\":\"解決方案\"}"
+    },
+    {
+      "name": "Language switch returns to English without leaving the page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop mega → HPC detail works with relative URLs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Back returns to the subpath home without a stale overlay",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Static POST failure shows the mailto success state (not a dead end)",
+      "pass": true,
+      "detail": "{\"sent\":\"mailto\",\"bodyHidden\":true,\"panel\":false}"
+    },
+    {
+      "name": "Mailto subject/body contain the real inquiry fields",
+      "pass": true,
+      "detail": "mailto:hello@antares.cloud?subject=Website inquiry — Healthcare&body=Name: Static QA\r\nCompany: Antares QA\r\nBusiness email: qa-static@example.com\r\nInterest: Healthcare\r\nGPU platform: NVIDIA GB300 NVL72\r\nWorkload or project:\r\nSubpath static-site fallback check. Not a real inquiry."
+    },
+    {
+      "name": "Mailto panel copy is clear and bilingual-ready",
+      "pass": true,
+      "detail": "Your email is ready to send. Your email app should open with your inquiry filled in. Send it to hello@antares.cloud to reach our team. Reopen the email"
+    },
+    {
+      "name": "“Send another inquiry” restores the form after mailto fallback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mailto fallback raises no uncaught script errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "file:// loads styles, font and a painted Canvas hero",
+      "pass": true,
+      "detail": "{\"hasHero\":true,\"canvas\":3006278,\"bg\":\"rgb(15, 82, 76)\",\"font\":\"\\\"Noto Sans SC\\\", \\\"PingFang TC\\\", \\\"Microsoft JhengHei\\\", \\\"Segoe UI\\\", sans-serif\",\"links\":[\"file:///D:/PersonalDocs/Documents/Working_Files/E-commerce/01%20JP%20Vehicle%20Trading/Websites/antares-emerald/site/\"]}"
+    },
+    {
+      "name": "file:// preview has no page or resource errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

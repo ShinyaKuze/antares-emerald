@@ -1,0 +1,165 @@
+
+1. Routes, HTTP status and document basics
+PASS  GET / → 200 HTML
+PASS  / has a single document language + h1
+PASS  GET /solutions/ → 200 HTML
+PASS  /solutions/ has a single document language + h1
+PASS  GET /solutions/hpc-data-center/ → 200 HTML
+PASS  /solutions/hpc-data-center/ has a single document language + h1
+PASS  GET /solutions/ai-infrastructure/ → 200 HTML
+PASS  /solutions/ai-infrastructure/ has a single document language + h1
+PASS  GET /industries/ → 200 HTML
+PASS  /industries/ has a single document language + h1
+PASS  GET /industries/cloud-services/ → 200 HTML
+PASS  /industries/cloud-services/ has a single document language + h1
+PASS  GET /industries/machine-learning/ → 200 HTML
+PASS  /industries/machine-learning/ has a single document language + h1
+PASS  GET /industries/financial-services/ → 200 HTML
+PASS  /industries/financial-services/ has a single document language + h1
+PASS  GET /industries/physical-ai-robotics/ → 200 HTML
+PASS  /industries/physical-ai-robotics/ has a single document language + h1
+PASS  GET /industries/retail-commerce/ → 200 HTML
+PASS  /industries/retail-commerce/ has a single document language + h1
+PASS  GET /industries/media-entertainment/ → 200 HTML
+PASS  /industries/media-entertainment/ has a single document language + h1
+PASS  GET /industries/healthcare/ → 200 HTML
+PASS  /industries/healthcare/ has a single document language + h1
+PASS  GET /industries/other-industries/ → 200 HTML
+PASS  /industries/other-industries/ has a single document language + h1
+PASS  GET /about/ → 200 HTML
+PASS  /about/ has a single document language + h1
+PASS  GET /about/team/ → 200 HTML
+PASS  GET /about/partners/ → 200 HTML
+PASS  GET /contact/ → 200 HTML
+PASS  /contact/ has a single document language + h1
+PASS  GET /privacy-policy/ → 200 HTML
+PASS  /privacy-policy/ has a single document language + h1
+PASS  Unknown URL → branded 404, status 404
+PASS  Branded 404 links home
+PASS  robots.txt served
+PASS  Health endpoint responds
+
+2. Every internal link, anchor, id and image (desktop, EN)
+PASS  / exactly one populated h1
+PASS  /solutions/ exactly one populated h1
+PASS  /solutions/hpc-data-center/ exactly one populated h1
+PASS  /solutions/ai-infrastructure/ exactly one populated h1
+PASS  /industries/ exactly one populated h1
+PASS  /industries/cloud-services/ exactly one populated h1
+PASS  /industries/machine-learning/ exactly one populated h1
+PASS  /industries/financial-services/ exactly one populated h1
+PASS  /industries/physical-ai-robotics/ exactly one populated h1
+PASS  /industries/retail-commerce/ exactly one populated h1
+PASS  /industries/media-entertainment/ exactly one populated h1
+PASS  /industries/healthcare/ exactly one populated h1
+PASS  /industries/other-industries/ exactly one populated h1
+PASS  /about/ exactly one populated h1
+PASS  /about/team/ exactly one populated h1
+PASS  /about/partners/ exactly one populated h1
+PASS  /contact/ exactly one populated h1
+PASS  /privacy-policy/ exactly one populated h1
+PASS  No dead href="#" links
+PASS  No duplicate ids on any page
+PASS  No visible links without an accessible name
+PASS  All <img> carry alt attributes
+PASS  Crawl console + HTTP errors are zero
+PASS  All 29 unique internal link targets return 2xx
+PASS  All internal hash anchors resolve to a target id
+PASS  All 70 referenced image variants load (img src/srcset)
+PASS  Redirect routes declare noindex and target the correct anchors
+
+3. Desktop mega menu: hover, hand-off, dismissal, click-through
+PASS  Hover opens Solution mega
+PASS  Solution mega exposes 2 solution cards
+PASS  Solution trigger reports aria-expanded=true
+PASS  Hovering Industries closes Solution and opens Industries
+PASS  Only one mega is open at a time
+PASS  Industries mega lists all 8 industries
+PASS  Hovering Company opens it alone with 3 links
+PASS  Leaving the nav retracts the mega within 150 ms
+PASS  Header drops is-mega-open after retract
+PASS  Contact is clickable while an open mega is retracting
+PASS  Mega state is cleared after direct nav click
+PASS  Escape closes an open mega and returns focus to its trigger
+PASS  Mega reopens on hover before scroll test
+PASS  Scrolling immediately closes any open mega
+PASS  Clicking outside the header closes the mega
+PASS  Solution mega link navigates correctly
+PASS  Page transition completes cleanly (no is-leaving lock)
+PASS  Back navigation restores home without a stale menu
+PASS  Company → Our Team lands at /about/#our-team
+PASS  Our Team anchor is scrolled into view
+PASS  Console errors during nav tests are zero
+
+4. Mobile drawer at 390×844: focus, accordions, lock, Escape, scrim, resize
+PASS  Menu toggle opens the mobile drawer
+PASS  Drawer locks body scrolling
+PASS  Focus moves inside the drawer on open
+PASS  Drawer has 3 accordion groups + direct Contact link
+PASS  Solutions accordion opens on tap
+PASS  Opening Industries closes the previous accordion
+PASS  Drawer link navigates and closes itself
+PASS  Drawer navigation releases the page lock
+PASS  Drawer aria-expanded is reset after link visit
+PASS  Escape closes the drawer and restores toggle focus
+PASS  Tapping the exposed scrim at tablet width dismisses the drawer
+PASS  Resizing to desktop dismisses an open drawer and unlocks scroll
+PASS  No horizontal overflow on mobile while/after menus
+PASS  Console errors during mobile drawer tests are zero
+
+5. EN ⇄ 繁體中文 switching, persistence and dynamic content
+PASS  Default language is English
+PASS  Header switch changes html lang to zh-Hant
+PASS  Document title updates in-language
+PASS  Hero switches to Traditional Chinese copy (only zh spans visible)
+PASS  Language buttons reflect aria-pressed state
+PASS  Preference is stored as zh
+PASS  Meta description and image alt switch language
+PASS  Chinese persists across a page navigation
+PASS  Switching back restores English instantly
+PASS  ?lang=zh is honoured by the bootstrap script
+PASS  Console errors during language tests are zero
+
+6. Contact form: prefill, validation, bilingual errors, submit, reset, API
+PASS  ?interest=healthcare preselects the interest field
+PASS  Empty submit shows validation summary and stops
+PASS  Invalid required fields are marked and first field focused
+PASS  Field-level error text is populated
+PASS  Validation messages switch to Chinese while visible
+PASS  Validation messages switch back to English
+PASS  Malformed email produces an inline error
+PASS  Valid email clears its inline error
+PASS  Unchecked consent blocks submit and focuses the checkbox
+PASS  Tapping the custom consent box checks the control
+PASS  Valid inquiry submits, hides form and shows success state
+PASS  Success copy is visible and in the active language
+PASS  “Send another” restores an empty form (URL interest reapplied)
+PASS  API rejects malformed JSON with 400
+PASS  API rejects non-JSON content type with 415
+PASS  API validates missing fields with 400 + errors map
+PASS  API accepts a valid inquiry with {ok:true,id}
+PASS  Console errors during form tests are zero
+
+7. FAQ accordion & cookie preferences
+PASS  FAQ has at least 5 questions and one starts open
+PASS  Opening a second FAQ closes the first (single-open accordion)
+PASS  FAQ can be closed by clicking its summary again
+PASS  Cookie Settings opens the preferences dialog
+PASS  Optional analytics is off before any choice
+PASS  Saving cookie preferences closes dialog and stores boolean choice
+PASS  Saved cookie preference is restored after reload
+PASS  Escape dismisses the cookie dialog
+PASS  Console errors during FAQ/cookie tests are zero
+
+8. Hero Canvas 2D: non-blank, animating, reduced-motion, responsiveness
+PASS  Hero canvas has a real backing bitmap
+PASS  Hero canvas draws non-empty pixels
+PASS  Hero canvas is animating frame-to-frame
+PASS  Reduced-motion freezes the canvas loop
+PASS  No console errors during canvas tests
+PASS  Mobile hero canvas renders inside the viewport without overflow
+
+9. Reduced-motion page transition (no animation lock)
+PASS  Reduced-motion navigation lands cleanly on /solutions/
+
+AUDIT SUMMARY: 145/145 passed, 0 failed

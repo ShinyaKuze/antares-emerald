@@ -1,0 +1,736 @@
+{
+  "base": "http://127.0.0.1:8093",
+  "date": "2026-12-23T06:20:49.445Z",
+  "passed": 145,
+  "failed": 0,
+  "total": 145,
+  "fatal": null,
+  "failures": [],
+  "results": [
+    {
+      "name": "GET / → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /solutions/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/solutions/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /solutions/hpc-data-center/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/solutions/hpc-data-center/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /solutions/ai-infrastructure/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/solutions/ai-infrastructure/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/cloud-services/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/cloud-services/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/machine-learning/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/machine-learning/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/financial-services/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/financial-services/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/physical-ai-robotics/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/physical-ai-robotics/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/retail-commerce/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/retail-commerce/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/media-entertainment/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/media-entertainment/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/healthcare/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/healthcare/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /industries/other-industries/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/industries/other-industries/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /about/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/about/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /about/team/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "GET /about/partners/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "GET /contact/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/contact/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "GET /privacy-policy/ → 200 HTML",
+      "pass": true,
+      "detail": "200 text/html"
+    },
+    {
+      "name": "/privacy-policy/ has a single document language + h1",
+      "pass": true,
+      "detail": "static HTML structure"
+    },
+    {
+      "name": "Unknown URL → branded 404, status 404",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "name": "Branded 404 links home",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "robots.txt served",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Health endpoint responds",
+      "pass": true,
+      "detail": "{\"ok\":true,\"service\":\"antares-emerald\",\"storage\":\"disabled\"}"
+    },
+    {
+      "name": "/ exactly one populated h1",
+      "pass": true,
+      "detail": "CLOUD INFRASTRUCTURE BUILT FOR AI AND HIGH-PERFORMANCE COMPUTING"
+    },
+    {
+      "name": "/solutions/ exactly one populated h1",
+      "pass": true,
+      "detail": "Infrastructure, engineered for what comes next."
+    },
+    {
+      "name": "/solutions/hpc-data-center/ exactly one populated h1",
+      "pass": true,
+      "detail": "High-Performance Computing Data Center Solution"
+    },
+    {
+      "name": "/solutions/ai-infrastructure/ exactly one populated h1",
+      "pass": true,
+      "detail": "Growth-Oriented AI Infrastructure"
+    },
+    {
+      "name": "/industries/ exactly one populated h1",
+      "pass": true,
+      "detail": "Compute, tailored to your ambition."
+    },
+    {
+      "name": "/industries/cloud-services/ exactly one populated h1",
+      "pass": true,
+      "detail": "Cloud Services"
+    },
+    {
+      "name": "/industries/machine-learning/ exactly one populated h1",
+      "pass": true,
+      "detail": "Machine Learning"
+    },
+    {
+      "name": "/industries/financial-services/ exactly one populated h1",
+      "pass": true,
+      "detail": "Financial Services"
+    },
+    {
+      "name": "/industries/physical-ai-robotics/ exactly one populated h1",
+      "pass": true,
+      "detail": "Physical AI & Robotics"
+    },
+    {
+      "name": "/industries/retail-commerce/ exactly one populated h1",
+      "pass": true,
+      "detail": "Retail & Commerce"
+    },
+    {
+      "name": "/industries/media-entertainment/ exactly one populated h1",
+      "pass": true,
+      "detail": "Media & Entertainment"
+    },
+    {
+      "name": "/industries/healthcare/ exactly one populated h1",
+      "pass": true,
+      "detail": "Healthcare"
+    },
+    {
+      "name": "/industries/other-industries/ exactly one populated h1",
+      "pass": true,
+      "detail": "Other Industries"
+    },
+    {
+      "name": "/about/ exactly one populated h1",
+      "pass": true,
+      "detail": "Cloud infrastructure built for AI and high-performance computing."
+    },
+    {
+      "name": "/about/team/ exactly one populated h1",
+      "pass": true,
+      "detail": "Cloud infrastructure built for AI and high-performance computing."
+    },
+    {
+      "name": "/about/partners/ exactly one populated h1",
+      "pass": true,
+      "detail": "Cloud infrastructure built for AI and high-performance computing."
+    },
+    {
+      "name": "/contact/ exactly one populated h1",
+      "pass": true,
+      "detail": "Let's talk about your next workload."
+    },
+    {
+      "name": "/privacy-policy/ exactly one populated h1",
+      "pass": true,
+      "detail": "Privacy Policy"
+    },
+    {
+      "name": "No dead href=\"#\" links",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "No duplicate ids on any page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No visible links without an accessible name",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "All <img> carry alt attributes",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "Crawl console + HTTP errors are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 29 unique internal link targets return 2xx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All internal hash anchors resolve to a target id",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All 70 referenced image variants load (img src/srcset)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Redirect routes declare noindex and target the correct anchors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Hover opens Solution mega",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Solution mega exposes 2 solution cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Solution trigger reports aria-expanded=true",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Hovering Industries closes Solution and opens Industries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Only one mega is open at a time",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Industries mega lists all 8 industries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Hovering Company opens it alone with 3 links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Leaving the nav retracts the mega within 150 ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Header drops is-mega-open after retract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contact is clickable while an open mega is retracting",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mega state is cleared after direct nav click",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes an open mega and returns focus to its trigger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mega reopens on hover before scroll test",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Scrolling immediately closes any open mega",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Clicking outside the header closes the mega",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Solution mega link navigates correctly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Page transition completes cleanly (no is-leaving lock)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Back navigation restores home without a stale menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Company → Our Team lands at /about/#our-team",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Our Team anchor is scrolled into view",
+      "pass": true,
+      "detail": "{\"top\":115,\"h\":1306,\"scrollY\":1606}"
+    },
+    {
+      "name": "Console errors during nav tests are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Menu toggle opens the mobile drawer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Drawer locks body scrolling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Focus moves inside the drawer on open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Drawer has 3 accordion groups + direct Contact link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Solutions accordion opens on tap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Opening Industries closes the previous accordion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Drawer link navigates and closes itself",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Drawer navigation releases the page lock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Drawer aria-expanded is reset after link visit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes the drawer and restores toggle focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tapping the exposed scrim at tablet width dismisses the drawer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Resizing to desktop dismisses an open drawer and unlocks scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No horizontal overflow on mobile while/after menus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Console errors during mobile drawer tests are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Default language is English",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Header switch changes html lang to zh-Hant",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Document title updates in-language",
+      "pass": true,
+      "detail": "Antares 安塔里斯 — 為 AI 與高效能運算而生的雲端基礎設施"
+    },
+    {
+      "name": "Hero switches to Traditional Chinese copy (only zh spans visible)",
+      "pass": true,
+      "detail": "為 AI 與高效能運算 而生的雲端基礎設施"
+    },
+    {
+      "name": "Language buttons reflect aria-pressed state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Preference is stored as zh",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Meta description and image alt switch language",
+      "pass": true,
+      "detail": "{\"alt\":\"流經玻璃質感冷卻通道的明亮藍色光流\",\"altZh\":\"流經玻璃質感冷卻通道的明亮藍色光流\"}"
+    },
+    {
+      "name": "Chinese persists across a page navigation",
+      "pass": true,
+      "detail": "為下一個時代，\n預先建好基礎設施。"
+    },
+    {
+      "name": "Switching back restores English instantly",
+      "pass": true,
+      "detail": "Infrastructure, engineered\nfor what comes next."
+    },
+    {
+      "name": "?lang=zh is honoured by the bootstrap script",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Console errors during language tests are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "?interest=healthcare preselects the interest field",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Empty submit shows validation summary and stops",
+      "pass": true,
+      "detail": "{\"summary\":\"Please review the highlighted fields and try again.\",\"summaryHidden\":false,\"focus\":\"firstName\",\"bad\":[\"firstName\",\"lastName\",\"company\",\"email\",\"consent\"],\"err\":\"Please enter your first name.\"}"
+    },
+    {
+      "name": "Invalid required fields are marked and first field focused",
+      "pass": true,
+      "detail": "{\"summary\":\"Please review the highlighted fields and try again.\",\"summaryHidden\":false,\"focus\":\"firstName\",\"bad\":[\"firstName\",\"lastName\",\"company\",\"email\",\"consent\"],\"err\":\"Please enter your first name.\"}"
+    },
+    {
+      "name": "Field-level error text is populated",
+      "pass": true,
+      "detail": "Please enter your first name."
+    },
+    {
+      "name": "Validation messages switch to Chinese while visible",
+      "pass": true,
+      "detail": "{\"summary\":\"請查看標示的欄位後再試一次。\",\"err\":\"請輸入您的名字。\"}"
+    },
+    {
+      "name": "Validation messages switch back to English",
+      "pass": true,
+      "detail": "Please enter your first name."
+    },
+    {
+      "name": "Malformed email produces an inline error",
+      "pass": true,
+      "detail": "Please enter a valid email address."
+    },
+    {
+      "name": "Valid email clears its inline error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchecked consent blocks submit and focuses the checkbox",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tapping the custom consent box checks the control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Valid inquiry submits, hides form and shows success state",
+      "pass": true,
+      "detail": "{\"bodyHidden\":true,\"sent\":\"true\",\"text\":\"Thank you — your inquiry is with us. Our team will review your requirements and reply by email. In the meantime, you can reach us directly at hello@antares.cloud. Send another inquiry\",\"busy\":\"false\",\"btnDisabled\":false}"
+    },
+    {
+      "name": "Success copy is visible and in the active language",
+      "pass": true,
+      "detail": "Thank you — your inquiry is with us. Our team will review your requirements and reply by email. In the meantime, you can reach us directly at hello@antares.cloud. Send another inquiry"
+    },
+    {
+      "name": "“Send another” restores an empty form (URL interest reapplied)",
+      "pass": true,
+      "detail": "{\"bodyHidden\":false,\"successHidden\":true,\"first\":\"\",\"consent\":false,\"interest\":\"healthcare\",\"focus\":\"firstName\"}"
+    },
+    {
+      "name": "API rejects malformed JSON with 400",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "API rejects non-JSON content type with 415",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "API validates missing fields with 400 + errors map",
+      "pass": true,
+      "detail": "{\"ok\":false,\"errors\":{\"firstName\":\"First name is required.\",\"lastName\":\"Last name is required.\",\"company\":\"Company name is required.\",\"email\":\"A business email is required.\",\"interest\":\"Please select a valid area of interest.\",\"consent\":\"Consent is required to respond to your inquiry.\"}}"
+    },
+    {
+      "name": "API accepts a valid inquiry with {ok:true,id}",
+      "pass": true,
+      "detail": "{\"ok\":true,\"id\":\"1c703fce8190\"}"
+    },
+    {
+      "name": "Console errors during form tests are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FAQ has at least 5 questions and one starts open",
+      "pass": true,
+      "detail": "6 items true,false,false,false,false,false"
+    },
+    {
+      "name": "Opening a second FAQ closes the first (single-open accordion)",
+      "pass": true,
+      "detail": "false,true,false,false,false,false"
+    },
+    {
+      "name": "FAQ can be closed by clicking its summary again",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cookie Settings opens the preferences dialog",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Optional analytics is off before any choice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Saving cookie preferences closes dialog and stores boolean choice",
+      "pass": true,
+      "detail": "{\"analytics\":true,\"savedAt\":\"2026-12-23T06:20:41.687Z\"}"
+    },
+    {
+      "name": "Saved cookie preference is restored after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape dismisses the cookie dialog",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Console errors during FAQ/cookie tests are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Hero canvas has a real backing bitmap",
+      "pass": true,
+      "detail": "{\"w\":1440,\"h\":900,\"cssW\":1440,\"cssH\":900,\"nonEmpty\":24453,\"hash\":-860870818,\"dpr\":1}"
+    },
+    {
+      "name": "Hero canvas draws non-empty pixels",
+      "pass": true,
+      "detail": "24453"
+    },
+    {
+      "name": "Hero canvas is animating frame-to-frame",
+      "pass": true,
+      "detail": "-860870818 → 358217399"
+    },
+    {
+      "name": "Reduced-motion freezes the canvas loop",
+      "pass": true,
+      "detail": "759820671 → 759820671"
+    },
+    {
+      "name": "No console errors during canvas tests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile hero canvas renders inside the viewport without overflow",
+      "pass": true,
+      "detail": "{\"w\":780,\"h\":1688,\"cssW\":390,\"nonEmpty\":11652,\"scrollW\":390,\"innerW\":390}"
+    },
+    {
+      "name": "Reduced-motion navigation lands cleanly on /solutions/",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

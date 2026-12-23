@@ -1,0 +1,62 @@
+
+Static host under a subdirectory: http://127.0.0.1:8125/antares-emerald/site
+PASS  200 · /
+PASS  Subpath document, CSS + one h1 · /
+PASS  200 · /solutions/
+PASS  Subpath document, CSS + one h1 · /solutions/
+PASS  200 · /solutions/hpc-data-center/
+PASS  Subpath document, CSS + one h1 · /solutions/hpc-data-center/
+PASS  200 · /solutions/ai-infrastructure/
+PASS  Subpath document, CSS + one h1 · /solutions/ai-infrastructure/
+PASS  200 · /industries/
+PASS  Subpath document, CSS + one h1 · /industries/
+PASS  200 · /industries/cloud-services/
+PASS  Subpath document, CSS + one h1 · /industries/cloud-services/
+PASS  200 · /industries/machine-learning/
+PASS  Subpath document, CSS + one h1 · /industries/machine-learning/
+PASS  200 · /industries/financial-services/
+PASS  Subpath document, CSS + one h1 · /industries/financial-services/
+PASS  200 · /industries/physical-ai-robotics/
+PASS  Subpath document, CSS + one h1 · /industries/physical-ai-robotics/
+PASS  200 · /industries/retail-commerce/
+PASS  Subpath document, CSS + one h1 · /industries/retail-commerce/
+PASS  200 · /industries/media-entertainment/
+PASS  Subpath document, CSS + one h1 · /industries/media-entertainment/
+PASS  200 · /industries/healthcare/
+PASS  Subpath document, CSS + one h1 · /industries/healthcare/
+PASS  200 · /industries/other-industries/
+PASS  Subpath document, CSS + one h1 · /industries/other-industries/
+PASS  200 · /about/
+PASS  Subpath document, CSS + one h1 · /about/
+PASS  200 · /about/team/
+PASS  Subpath document, CSS + one h1 · /about/team/
+PASS  200 · /about/partners/
+PASS  Subpath document, CSS + one h1 · /about/partners/
+PASS  200 · /contact/
+PASS  Subpath document, CSS + one h1 · /contact/
+PASS  200 · /privacy-policy/
+PASS  Subpath document, CSS + one h1 · /privacy-policy/
+PASS  No internal link resolves outside the project-site prefix
+PASS  All 29 unique internal targets return 200 under the subpath
+PASS  All internal hash anchors resolve under the subpath
+PASS  Subpath crawl emits no console, HTTP or request errors
+PASS  All images load during a natural mobile scroll
+PASS  Static home has no horizontal overflow at 390px
+PASS  Hero Canvas 2D is painted and animating from a static host
+PASS  Language switch on a static host changes hero + navigation to zh-Hant
+PASS  Language switch returns to English without leaving the page
+PASS  Desktop mega → HPC detail works with relative URLs
+PASS  Back returns to the subpath home without a stale overlay
+
+Contact mailto fallback on a plain static server
+PASS  Static POST failure shows the mailto success state (not a dead end)
+PASS  Mailto subject/body contain the real inquiry fields
+PASS  Mailto panel copy is clear and bilingual-ready
+PASS  “Send another inquiry” restores the form after mailto fallback
+PASS  Mailto fallback raises no uncaught script errors
+
+file:// preview (double-click index.html)
+PASS  file:// loads styles, font and a painted Canvas hero
+PASS  file:// preview has no page or resource errors
+
+STATIC SUMMARY: 54/54 passed, 0 failed

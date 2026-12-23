@@ -1,0 +1,19 @@
+# Local runs
+__pycache__/
+*.py[cod]
+/data/
+qa/server-*.log
+qa/server-pids.txt
+
+# QA-only dependencies and scratch captures (runtime is dependency-free)
+qa/node_modules/
+qa/screens/
+qa/snaps/
+qa/tmp-*/
+qa/.static-server-root/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
